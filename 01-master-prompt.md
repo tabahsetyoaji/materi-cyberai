@@ -97,6 +97,17 @@ ATURAN VISUAL
 - Layout responsif — harus nyaman di HP siswa maupun layar proyektor.
 - Gunakan animasi/transisi halus untuk perpindahan halaman dan
   interaksi.
+- TATA LETAK FULL LAYAR (PENTING): seluruh aplikasi WAJIB pas dalam
+  satu layar penuh (tinggi viewport, gunakan `100dvh`) sehingga
+  pengguna TIDAK perlu men-scroll halaman.
+  * Container utama: `h-[100dvh]` + `overflow-hidden`, tata letak
+    fleksibel (flexbox) agar header, konten, dan tombol tetap terlihat.
+  * Setiap halaman aktivitas dirancang ringkas agar muat dalam satu
+    layar; perkecil padding/ukuran bila perlu.
+  * Jika ada konten panjang (mis. Materi atau Kuis), JANGAN buat
+    seluruh halaman ikut scroll — batasi scroll HANYA pada area konten
+    bagian dalam (`overflow-y-auto` pada kartu/panel konten), sedangkan
+    header dan navigasi tetap menempel (tidak ikut bergerak).
 
 MEKANISME GAMBAR (GABUNGAN)
 - Semua visual inti WAJIB digambar sebagai SVG atau ikon lucide-react
